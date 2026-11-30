@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Tuls Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f4f7f5;
+      --text: #192823;
+      --muted: #465d55;
+      --accent: #12624e;
+      --line: #d3ded8;
+      --surface: #e6f1eb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #17231f;
+        --text: #edf5f0;
+        --muted: #baccc3;
+        --accent: #8edec3;
+        --line: #395048;
+        --surface: #24382f;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.8;
+      overflow-wrap: break-word;
+    }
+
+    .page { max-width: 46rem; margin-inline: auto; padding: 1.5rem clamp(1rem, 5vw, 2.25rem) 3rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.125rem 1.25rem; align-items: center; border-bottom: 1px solid var(--line); }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; }
+    nav a[aria-current="page"] { color: var(--text); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent); }
+    .brand { margin-inline-end: auto; font-weight: 770; color: var(--accent); }
+    header { margin-block: 2rem 1.75rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 7vw, 2.65rem); line-height: 1.25; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 0.65rem; font-size: 1.25rem; line-height: 1.45; }
+    p { margin: 0 0 0.75rem; }
+    .updated { color: var(--muted); font-size: 0.875rem; margin-top: 0.45rem; }
+    .intro { background: var(--surface); border-radius: 0.85rem; padding: 0.85rem 1rem; }
+    section { border-top: 1px solid var(--line); margin-top: 1.55rem; padding-top: 1.15rem; }
+    ul { margin: 0; padding-inline-start: 1.35rem; }
+    li + li { margin-top: 0.45rem; }
+    a { color: var(--accent); text-underline-offset: 0.17em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 0.15rem; }
+    .skip:not(:focus) { position: absolute; inline-size: 1px; block-size: 1px; clip-path: inset(50%); white-space: nowrap; overflow: hidden; }
+    footer { padding-top: 1rem; margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
+
+    @media (max-width: 21rem) {
+      .page { padding-inline: 0.85rem; }
+      nav { column-gap: 0.85rem; }
+    }
+
+    @media print { nav, .skip, footer { display: none; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="page">
+    <nav aria-label="Tuls policies">
+      <span class="brand">Tuls</span>
+      <a href="privacy-en.html" aria-current="page">Privacy Policy</a>
+      <a href="terms-en.html">User Agreement</a>
+    </nav>
+    <main id="content">
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Effective <time datetime="2026-11-30">November 30, 2026</time></p>
+      </header>
+
+      <p class="intro">Tuls is an offline toolbox. Calculations, scanning, camera frame analysis, sound measurement, and media conversion run on your device. Tuls has no app accounts, developer-operated backend, ads, or analytics SDK.</p>
+
+      <section>
+        <h2>Device permissions and user input</h2>
+        <ul>
+          <li><strong>Camera.</strong> When you open the scanner and grant access, Tuls reads camera frames to recognize QR codes and barcodes in real time. Tuls does not keep those frames.</li>
+          <li><strong>Microphone.</strong> When you start the sound meter and grant access, Tuls reads the audio signal and calculates sound levels on the device. It does not keep recordings.</li>
+          <li><strong>Motion sensors.</strong> The level reads the direction of gravity to measure the device's current tilt.</li>
+          <li><strong>Photos and files.</strong> Tuls accesses items you select with the system picker for tasks such as conversion, compression, and scanning. Downloads of cloud-only items, exports, and sharing are handled by the operating system or the service you choose.</li>
+          <li><strong>Notifications.</strong> If you allow notifications, the countdown timer can schedule a local alert on your device.</li>
+        </ul>
+        <p>You can change app permissions in Settings on your iPhone or iPad. Turning off a permission can make tools that need it unavailable.</p>
+      </section>
+
+      <section>
+        <h2>Local storage, deletion, and exports</h2>
+        <p>Favorites, checklists, custom choices, timing records, and similar items are stored locally for your next use. You can remove or reset editable records in their tools or use Delete App in Settings to remove Tuls and its associated data from the device. Exports, shared copies, and system backups are managed by their respective destinations or the operating system.</p>
+        <p>Media processing can create temporary copies and exports in the app's temporary folder. Tuls attempts to clean up those files when they are no longer in use. Results are written to the system clipboard when you explicitly copy them.</p>
+      </section>
+
+      <section>
+        <h2>Purchases through Apple</h2>
+        <p>Apple handles in-app purchases, renewals, restoration, and subscription management. Tuls reads verified StoreKit transactions and entitlements to unlock and restore Pro access and check whether it is active. Apple manages payment information and Apple Accounts. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p>
+      </section>
+
+      <section>
+        <h2>Online policies and feedback</h2>
+        <p>GitHub Pages hosts the Privacy Policy and User Agreement. When you open the online version in Tuls or in a browser, GitHub logs visitor IP addresses for security purposes. These pages use no Tuls tracking, analytics, or advertising scripts. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+        <p>You can use the public feedback page for general support, privacy questions, or deletion requests. Posts and GitHub usernames may be public. Please keep personal information, email addresses, receipts, passwords, and tool inputs out of public posts. <a href="https://github.com/funchan666/tuls-legal/issues">Tuls public feedback</a></p>
+      </section>
+
+      <section>
+        <h2>Policy updates</h2>
+        <p>If how we handle data changes, we will update this page and its date. A copy is included in the app for offline reading.</p>
+      </section>
+    </main>
+    <footer>Tuls · <a href="terms-en.html">User Agreement</a></footer>
+  </div>
+</body>
+</html>
